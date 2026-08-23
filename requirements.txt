@@ -1,0 +1,12 @@
+tensorflow==2.21.0
+numpy==1.26.4
+pandas
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+pillow
+joblib
+streamlit==1.61.1
+opencv-python-headless==4.11.0.86
+mediapipe==1.0.1
